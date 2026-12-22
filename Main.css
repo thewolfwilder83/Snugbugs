@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New', monospace;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fae9da;
+  background-image: url("3.png") ;
+  background-size: contain;       /* Scales image to fill the screen without stretching */
+  background-position: center;  /* Keeps the center of the image visible */
+  background-repeat: no-repeat; /* Prevents the image from tiling */
+  background-attachment: fixed; /* Optional: keeps the image fixed while scrolling */
+  min-height: 50vh;            /* Ensures the container is at least full screen height */
+  margin: 0; 
+}
+
+.app {
+  background-color: #fff;
+  width: 90%;
+  max-width: 600px;
+  margin: 100px auto 0;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.app h1 {
+  font-size: 25px;
+  color:rgb(16, 16, 16);
+  font-weight: 800;
+  border-bottom: 1px solid #333;
+  padding-bottom: 30px;
+  text-align: center;
+}
+
+.quiz {
+  padding: 20px 0;
+
+}
+
+.quiz h2 {
+  font-size: 18px;
+  color: rgb(16, 16, 16);
+  font-weight: 1000;
+}
+
+.btn {
+  background-color: #facccf;
+  color:#333;
+  font-weight: 600;
+  width: 100%;
+  border: 1px solid #333;
+  padding: 10px;
+  margin: 10px 0;
+  text-align: center;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:hover:not([disabled]) {
+  background-color: #460a0d;
+  color:#fff;
+}
+
+.btn:disabled{
+  cursor: no-drop;
+}
+
+#next-btn {
+  background-color: #facce5;
+  color:#333;
+  font-weight: 600;
+  width: 100%;
+  border: 0;
+  padding: 10px;
+  margin: 20px auto 0;
+  display: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.correct {
+  background-color: #4CAF50;
+  color: #fff;
+}
+
+.incorrect {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.one {
+  margin: -10px 200px;
+  display: none;
+
+}
+
+.two {
+  margin: -90px 700px;
+  display: none;
+
+}
+
+.three {
+  margin: 10px 400px;
+  display: none;
+
+}
+
+.four {
+  margin: -60px 70px;
+  display: none;
+
+}
+
+.five {
+  margin: -200px 900px;
+  display: none;
+
+}
+
+.prize{
+  margin: 100px auto 0;
+  display:none;
+}
